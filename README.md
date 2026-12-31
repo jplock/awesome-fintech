@@ -174,6 +174,7 @@ Pull requests that don't fit these guidelines will be closed.
 - [Pave](https://pave.dev/) [B2B, [@pavedev](https://twitter.com/pavedev), [LinkedIn](https://www.linkedin.com/company/pave-dev/), [Careers](https://jobs.lever.co/PaveFinancial/)] - Cashflow API to analyze risk and build financial experiences.
 - [Ramp](https://ramp.com/) [B2B, [@tryramp](https://twitter.com/tryramp), [LinkedIn](https://www.linkedin.com/company/ramp/), [Careers](https://ramp.com/careers)] - Ramp is the finance automation platform designed to save you time and money.
 - [ReceiptClaimer](https://receiptclaimer.com.au) [B2B/B2C] - AI-powered tax deduction tracking and audit reconciliation platform for Australian landlords and sole traders. Automate expense tracking with OCR and maximize tax returns.
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) [B2B/B2SMB] - European commerce billing, automated EU VAT invoicing, multi-currency margin accounting, and 0% GMV commission B2B wholesale platform with an official OAuth 2.1 Remote MCP server (`com.warerushai/warerushai`).
 
 # License
 
